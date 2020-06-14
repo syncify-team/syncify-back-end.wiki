@@ -38,68 +38,83 @@ _Bonus - return activity_status to show if user is active_
 
  **deleteFriendship**
 
-Queries
-> **friendsList**
-> Search a user_id
-> Return list of friends (first_name, last_name, username, photo)
-> _Bonus - return activity_status to show if user is active_
+### Queries
+**friendsList**
+Search a user_id
+Return list of friends (first_name, last_name, username, photo)
+_Bonus - return activity_status to show if user is active_
 
-Excess:
+> ### Excess:
 > allFriendships
 > * Return all friendships (useful for dev but not in API)
 
  ## EpisodeStatus
-Mutations
-createEpisodeStatus
-Record episode_id, user_id
-Set playing = true
-Set startUTC = now
-Set completed = 0
-pauseEpisode
-Set playing = false
-Set positionWhilstPaused = milliseconds in track
-continueEpisode
-Set playing = true
-Set startUTC = now - positionWhilstPaused
-completeEpisode
-Set playing = false
-Set completed += 1
-Queries
-userListenHistory
-Input user_id
-Return all episodesStatuses user listened to in date order + user profile
-episodeStatusById
-Input episodeStatus id
-Return episode, position, friends listening
+### Mutations
+**createEpisodeStatus**
+* Record episode_id, user_id
+* Set playing = true
+* Set startUTC = now
+* Set completed = 0
 
-Nice to have
-usersListeningToThisEpisode
-Input episode id
-Return users listening to the episode currently, identify friends and non-friends
-friendsCurrentlyListening
-Input user_id
-Return list of friends that have an episode playing
-friendsActiveEpisodes
-Input user_id
-Return list of episodes (grouped by episode_id) with list of users listening
-friendsActivePodcasts
-Input user_id
-Return list of podcasts (grouped by podcast_id) with list of users listening
-friendsAllTimeEpisodes
-Input user_id
-Return list of episodes (grouped by episode_id) with list of users who listened
-friendsAllTimePodcasts
-Input user_id
-Return list of podcasts (grouped by podcast_id) with list of users who listened
-Also nice to have
-globalActiveEpisodes
-Return list of episodes (grouped by episode_id) with list of users(friends) listening and total number of users
-globalActivePodcasts
-Return list of podcasts (grouped by podcast_id) with list of users(friends) listening and total number of users
-globalAllTimeEpisodes
-Return list of episodes (grouped by episode_id) with list of users(friends) who listened and total number of users
-globalAllTimePodcasts
-Return list of podcasts (grouped by podcast_id) with list of users(friends who listened and total number of users
+**pauseEpisode**
+S* et playing = false
+* Set positionWhilstPaused = milliseconds in track
+
+**continueEpisode**
+* Set playing = true
+* Set startUTC = now - positionWhilstPaused
+
+**completeEpisode**
+* Set playing = false
+* Set completed += 1
+
+### Queries
+**userListenHistory**
+* Input user_id
+* Return all episodesStatuses user listened to in date order + user profile
+**episodeStatusById**
+* Input episodeStatus id
+* Return episode, position, friends listening
+
+### Nice to have
+
+**usersListeningToThisEpisode**
+* Input episode id
+* Return users listening to the episode currently, identify friends and non-friends
+
+**friendsCurrentlyListening**
+* Input user_id
+* Return list of friends that have an episode playing
+
+**friendsActiveEpisodes**
+* Input user_id
+* Return list of episodes (grouped by episode_id) with list of users listening
+
+**friendsActivePodcasts**
+* Input user_id
+* Return list of podcasts (grouped by podcast_id) with list of users listening
+
+**friendsAllTimeEpisodes**
+* Input user_id
+* Return list of episodes (grouped by episode_id) with list of users who listened
+
+**friendsAllTimePodcasts**
+* Input user_id
+* Return list of podcasts (grouped by podcast_id) with list of users who listened
+
+### Cool to have but totally not essential
+
+**globalActiveEpisodes**
+* Return list of episodes (grouped by episode_id) with list of users(friends) listening and total number of users
+
+**globalActivePodcasts**
+* Return list of podcasts (grouped by podcast_id) with list of users(friends) listening and total number of users
+
+**globalAllTimeEpisodes**
+* Return list of episodes (grouped by episode_id) with list of users(friends) who listened and total number of users
+
+**globalAllTimePodcasts**
+* Return list of podcasts (grouped by podcast_id) with list of users(friends who listened and total number of users
 
 
 
