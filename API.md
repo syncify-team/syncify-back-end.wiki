@@ -76,78 +76,91 @@ S* et playing = false
 * Input episodeStatus id
 * Return episode, position, friends listening
 
-### Nice to have
+> ### Nice to have
 
-**usersListeningToThisEpisode**
-* Input episode id
-* Return users listening to the episode currently, identify friends and non-friends
+> **usersListeningToThisEpisode**
+> * Input episode id
+> * Return users listening to the episode currently, identify friends and non-friends
 
-**friendsCurrentlyListening**
-* Input user_id
-* Return list of friends that have an episode playing
+> **friendsCurrentlyListening**
+> * Input user_id
+> * Return list of friends that have an episode playing
 
-**friendsActiveEpisodes**
-* Input user_id
-* Return list of episodes (grouped by episode_id) with list of users listening
+> **friendsActiveEpisodes**
+> * Input user_id
+> * Return list of episodes (grouped by episode_id) with list of users listening
 
-**friendsActivePodcasts**
-* Input user_id
-* Return list of podcasts (grouped by podcast_id) with list of users listening
+> **friendsActivePodcasts**
+> * Input user_id
+> * Return list of podcasts (grouped by podcast_id) with list of users listening
 
-**friendsAllTimeEpisodes**
-* Input user_id
-* Return list of episodes (grouped by episode_id) with list of users who listened
+> **friendsAllTimeEpisodes**
+> * Input user_id
+> * Return list of episodes (grouped by episode_id) with list of users who listened
 
-**friendsAllTimePodcasts**
-* Input user_id
-* Return list of podcasts (grouped by podcast_id) with list of users who listened
+> **friendsAllTimePodcasts**
+> * Input user_id
+> * Return list of podcasts (grouped by podcast_id) with list of users who listened
 
-### Cool to have but totally not essential
+> > ### Cool to have but totally not essential
 
-**globalActiveEpisodes**
-* Return list of episodes (grouped by episode_id) with list of users(friends) listening and total number of users
+> > **globalActiveEpisodes**
+> > * Return list of episodes (grouped by episode_id) with list of users(friends) listening and total number of users
 
-**globalActivePodcasts**
-* Return list of podcasts (grouped by podcast_id) with list of users(friends) listening and total number of users
+> > **globalActivePodcasts**
+> > * Return list of podcasts (grouped by podcast_id) with list of users(friends) listening and total number of users
 
-**globalAllTimeEpisodes**
-* Return list of episodes (grouped by episode_id) with list of users(friends) who listened and total number of users
+> > **globalAllTimeEpisodes**
+> > * Return list of episodes (grouped by episode_id) with list of users(friends) who listened and total number of users
 
-**globalAllTimePodcasts**
-* Return list of podcasts (grouped by podcast_id) with list of users(friends who listened and total number of users
-
-
-
-## Podcasts
-Mutations
-createPodcast
-podcast_title, url, author, owner, image_url
-Do not create a duplicate podcast
-updatePodcast
-Allow update of any item in row
-deletePodcast
-Queries
-searchPodcasts
-Input search term (allow podcast_title, author, owner)
-Return list of podcasts
-getPodcastEpisodes
-Input podcast_id
-Return list of episodes
+> > **globalAllTimePodcasts**
+> > * Return list of podcasts (grouped by podcast_id) with list of users(friends who listened and total number of users
 
 
-## Episodes
-Mutations
-createEpisode
-episode_title, podcast_id, image_url, description, episode_url
-Do not create a duplicate episode
-updateEpisode
-Allow update of episode_title, image_url, description, episode_url
-deleteEpisode
-Queries
-See “usersListeningToThisEpisode”
-searchEpisodes
-Input search term (allow episode_title, author, owner)
-Return list of podcasts
-getPodcastEpisodes
-Input podcast_id
-Return list of episodes
+
+> ## Podcasts
+
+> ### Mutations
+
+> **createPodcast**
+> * podcast_title, url, author, owner, image_url
+> * Do not create a duplicate podcast
+
+> **updatePodcast**
+> * Allow update of any item in row
+> * deletePodcast
+
+> ### Queries
+
+> **searchPodcasts**
+> * Input search term (allow podcast_title, author, owner)
+> * Return list of podcasts
+
+> **getPodcastEpisodes**
+> * Input podcast_id
+> * Return list of episodes
+
+
+> ## Episodes
+
+> ### Mutations
+
+> **createEpisode**
+> * episode_title, podcast_id, image_url, description, episode_url
+> * Do not create a duplicate episode
+
+> **updateEpisode**
+> * Allow update of episode_title, image_url, description, episode_url
+
+> **deleteEpisode**
+
+> ### Queries
+> See “usersListeningToThisEpisode”
+
+> **searchEpisodes**
+> * Input search term (allow episode_title, author, owner)
+> * Return list of podcasts
+
+> **getPodcastEpisodes**
+> * Input podcast_id
+> * Return list of episodes
