@@ -1,7 +1,3 @@
-List of endpoints
-
-Updated db diagram Beta - https://dbdiagram.io/d/5ee4c8d29ea313663b3a7d95
-
 ## Users
 ### Mutations
 **createUser**
