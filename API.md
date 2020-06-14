@@ -7,36 +7,36 @@ Updated db diagram Beta - https://dbdiagram.io/d/5ee4c8d29ea313663b3a7d95
 **createUser**
 * Do not create a user with the same email address or Auth0_id
 
-> **updateUser**
-> * Change name, image url, username, email address
+**updateUser**
+* Change name, image url, username, email address
 
-> **deleteUser**
+**deleteUser**
 
-Queries
-> **findUsersByInput**
-> * Search term can be name, username or email address
-> * Return list of users (first_name, last_name, username, photo)
-> _Bonus - return activity_status to show if user is active_
+### Queries
+**findUsersByInput**
+* Search term can be name, username or email address
+* Return list of users (first_name, last_name, username, photo)
+_Bonus - return activity_status to show if user is active_
 
-Excess
-> **allUsers**
-> * Return all users (useful for dev but not in API)
+### Excess
+**allUsers**
+* Return all users (useful for dev but not in API)
 
-> **userByAuthId**
-> * Search by auth0id
-> * Return single user
+**userByAuthId**
+* Search by auth0id
+* Return single user
 
-> **findUserById**
-> * Search for user by an id
-> * Return single user
+**findUserById**
+* Search for user by an id
+* Return single user
 
 ## Friendships
-Mutations
-> **createFriendship**
-> * Do not create duplicate friendship (check user_ids)
-> * User cannot be a friend with themself
+### Mutations
+ **createFriendship**
+ * Do not create duplicate friendship (check user_ids)
+ * User cannot be a friend with themself
 
-> **deleteFriendship**
+ **deleteFriendship**
 
 Queries
 > **friendsList**
