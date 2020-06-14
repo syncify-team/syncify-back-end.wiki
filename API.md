@@ -9,11 +9,13 @@ Mutations
 > **updateUser**
 > * Change name, image url, username, email address
 > **deleteUser**
+
 Queries
 > **findUsersByInput**
 > * Search term can be name, username or email address
 > * Return list of users (first_name, last_name, username, photo)
 > _Bonus - return activity_status to show if user is active_
+
 Excess
 > **allUsers**
 > * Return all users (useful for dev but not in API)
@@ -30,11 +32,13 @@ Mutations
 > * Do not create duplicate friendship (check user_ids)
 > * User cannot be a friend with themself
 > **deleteFriendship**
+
 Queries
 > **friendsList**
 > Search a user_id
 > Return list of friends (first_name, last_name, username, photo)
 > _Bonus - return activity_status to show if user is active_
+
 Excess:
 > allFriendships
 > * Return all friendships (useful for dev but not in API)
