@@ -18,4 +18,4 @@ See the mutations section for information on how to make mutations (changes to d
 ## New tables
 When you first build a new table you need to migrate it
 
-`knex migrate:make migration_name`
+`knex migrate:make _MIGRATION_NAME_HERE_`
