@@ -3,9 +3,9 @@ List of endpoints
 Updated db diagram Beta - https://dbdiagram.io/d/5ee4c8d29ea313663b3a7d95
 
 ## Users
-Mutations
-> **createUser**
-> * Do not create a user with the same email address or Auth0_id
+### Mutations
+**createUser**
+* Do not create a user with the same email address or Auth0_id
 
 > **updateUser**
 > * Change name, image url, username, email address
