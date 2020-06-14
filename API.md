@@ -1,115 +1,115 @@
 ## Users
 ### Mutations
-**createUser**
+1. **createUser**
 * Do not create a user with the same email address or Auth0_id
 
-**updateUser**
+2. **updateUser**
 * Change name, image url, username, email address
 
-**deleteUser**
+3. **deleteUser**
 
 ### Queries
-**findUsersByInput**
+1. **findUsersByInput**
 * Search term can be name, username or email address
 * Return list of users (first_name, last_name, username, photo)
 _Bonus - return activity_status to show if user is active_
 
 > ### Excess
-> **allUsers**
+> 2. **allUsers**
 > * Return all users (useful for dev but not in API)
 
-> **userByAuthId**
+> 3. **userByAuthId**
 > * Search by auth0id
 > * Return single user
 
-> **findUserById**
+> 4. **findUserById**
 > * Search for user by an id
 > * Return single user
 
 ## Friendships
 ### Mutations
- **createFriendship**
+1.  **createFriendship**
  * Do not create duplicate friendship (check user_ids)
  * User cannot be a friend with themself
 
- **deleteFriendship**
+2. **deleteFriendship**
 
 ### Queries
-**friendsList**
+1. **friendsList**
 Search a user_id
 Return list of friends (first_name, last_name, username, photo)
 _Bonus - return activity_status to show if user is active_
 
 > ### Excess:
-> allFriendships
+> 2. **allFriendships**
 > * Return all friendships (useful for dev but not in API)
 
  ## EpisodeStatus
 ### Mutations
-**createEpisodeStatus**
+1. **createEpisodeStatus**
 * Record episode_id, user_id
 * Set playing = true
 * Set startUTC = now
 * Set completed = 0
 
-**pauseEpisode**
+2. **pauseEpisode**
 S* et playing = false
 * Set positionWhilstPaused = milliseconds in track
 
-**continueEpisode**
+3. **continueEpisode**
 * Set playing = true
 * Set startUTC = now - positionWhilstPaused
 
-**completeEpisode**
+4. **completeEpisode**
 * Set playing = false
 * Set completed += 1
 
 ### Queries
-**userListenHistory**
+1. **userListenHistory**
 * Input user_id
 * Return all episodesStatuses user listened to in date order + user profile
-**episodeStatusById**
+2. **episodeStatusById**
 * Input episodeStatus id
 * Return episode, position, friends listening
 
 > ### Nice to have
 
-> **usersListeningToThisEpisode**
+> 3. **usersListeningToThisEpisode**
 > * Input episode id
 > * Return users listening to the episode currently, identify friends and non-friends
 
-> **friendsCurrentlyListening**
+> 4. **friendsCurrentlyListening**
 > * Input user_id
 > * Return list of friends that have an episode playing
 
-> **friendsActiveEpisodes**
+> 5. **friendsActiveEpisodes**
 > * Input user_id
 > * Return list of episodes (grouped by episode_id) with list of users listening
 
-> **friendsActivePodcasts**
+> 6. **friendsActivePodcasts**
 > * Input user_id
 > * Return list of podcasts (grouped by podcast_id) with list of users listening
 
-> **friendsAllTimeEpisodes**
+> 7. **friendsAllTimeEpisodes**
 > * Input user_id
 > * Return list of episodes (grouped by episode_id) with list of users who listened
 
-> **friendsAllTimePodcasts**
+> 8. **friendsAllTimePodcasts**
 > * Input user_id
 > * Return list of podcasts (grouped by podcast_id) with list of users who listened
 
 > > ### Cool to have but totally not essential
 
-> > **globalActiveEpisodes**
+> > 9. **globalActiveEpisodes**
 > > * Return list of episodes (grouped by episode_id) with list of users(friends) listening and total number of users
 
-> > **globalActivePodcasts**
+> > 10. **globalActivePodcasts**
 > > * Return list of podcasts (grouped by podcast_id) with list of users(friends) listening and total number of users
 
-> > **globalAllTimeEpisodes**
+> > 11. **globalAllTimeEpisodes**
 > > * Return list of episodes (grouped by episode_id) with list of users(friends) who listened and total number of users
 
-> > **globalAllTimePodcasts**
+> > 12. **globalAllTimePodcasts**
 > > * Return list of podcasts (grouped by podcast_id) with list of users(friends who listened and total number of users
 
 
@@ -118,21 +118,21 @@ S* et playing = false
 
 > ### Mutations
 
-> **createPodcast**
+> 1. **createPodcast**
 > * podcast_title, url, author, owner, image_url
 > * Do not create a duplicate podcast
 
-> **updatePodcast**
+> 2. **updatePodcast**
 > * Allow update of any item in row
 > * deletePodcast
 
 > ### Queries
 
-> **searchPodcasts**
+> 1. **searchPodcasts**
 > * Input search term (allow podcast_title, author, owner)
 > * Return list of podcasts
 
-> **getPodcastEpisodes**
+> 2. **getPodcastEpisodes**
 > * Input podcast_id
 > * Return list of episodes
 
@@ -141,22 +141,22 @@ S* et playing = false
 
 > ### Mutations
 
-> **createEpisode**
+> 1. **createEpisode**
 > * episode_title, podcast_id, image_url, description, episode_url
 > * Do not create a duplicate episode
 
-> **updateEpisode**
+> 2. **updateEpisode**
 > * Allow update of episode_title, image_url, description, episode_url
 
-> **deleteEpisode**
+> 3. **deleteEpisode**
 
 > ### Queries
 > See “usersListeningToThisEpisode”
 
-> **searchEpisodes**
+> 1. **searchEpisodes**
 > * Input search term (allow episode_title, author, owner)
 > * Return list of podcasts
 
-> **getPodcastEpisodes**
+> 2. **getPodcastEpisodes**
 > * Input podcast_id
 > * Return list of episodes
