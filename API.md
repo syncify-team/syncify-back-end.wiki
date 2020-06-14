@@ -3,41 +3,41 @@ List of endpoints
 Updated db diagram Beta - https://dbdiagram.io/d/5ee4c8d29ea313663b3a7d95
 
 ## Users
-* Mutations
-> * **createUser**
+Mutations
+> **createUser**
 > * Do not create a user with the same email address or Auth0_id
-> * **updateUser**
+> **updateUser**
 > * Change name, image url, username, email address
-> * **deleteUser**
-* Queries
-> * **findUsersByInput**
+> **deleteUser**
+Queries
+> **findUsersByInput**
 > * Search term can be name, username or email address
 > * Return list of users (first_name, last_name, username, photo)
-      _Bonus - return activity_status to show if user is active_
-* Excess
-* allUsers
-* Return all users (useful for dev but not in API)
-* userByAuthId
-* Search by auth0id
-* Return single user
-* findUserById
-* Search for user by an id
-* Return single user
+> _Bonus - return activity_status to show if user is active_
+Excess
+> **allUsers**
+> * Return all users (useful for dev but not in API)
+> **userByAuthId**
+> * Search by auth0id
+> * Return single user
+> **findUserById**
+> * Search for user by an id
+> * Return single user
 
 ## Friendships
 Mutations
-createFriendship
-Do not create duplicate friendship (check user_ids)
-User cannot be a friend with themself
-deleteFriendship
+> **createFriendship**
+> * Do not create duplicate friendship (check user_ids)
+> * User cannot be a friend with themself
+> **deleteFriendship**
 Queries
-friendsList
-Search a user_id
-Return list of friends (first_name, last_name, username, photo)
-Nice to have - return activity_status
+> **friendsList**
+> Search a user_id
+> Return list of friends (first_name, last_name, username, photo)
+> _Bonus - return activity_status to show if user is active_
 Excess:
-allFriendships
-Return all friendships (useful for dev but not in API)
+> allFriendships
+> * Return all friendships (useful for dev but not in API)
 
  ## EpisodeStatus
 Mutations
