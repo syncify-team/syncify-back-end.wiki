@@ -1,9 +1,23 @@
 List of mutations that can be used to add / amend data in the database
 
-Create a user
+## Users
+### Create a user
+```
+mutation createUser($input: UserCreationInput!){
+  createUser(input: $input){
+    username
+    email
+    first_name
+    last_name
+    social_login_type
+    auth0_id
+    image_url
+  }
+}
+```
 
-
-`{
+```
+{
   "input": {
 	  "username":"zxcv",
 	  "email":"zxcv@jbc.com",
@@ -11,5 +25,79 @@ Create a user
 	  "last_name":"xcv",
 	  "social_login_type":"google-oauth2",
 	  "auth0_id": "zxcv"
+          "image_url": "https://www.thestatesman.com/wp-content/uploads/2017/08/1493458748-beauty-face-517.jpg"
   }
-}`
+}
+```
+
+## Friendships
+### Create Friendship
+```
+mutation createFriendship($input: FriendshipCreationInput!){
+  createFriendship(input: $input){
+    id
+    user1 {
+      id
+    }
+    user2 {
+      id
+    }
+  }
+}
+```
+
+
+```
+{
+  "input": {
+    "user1_id": "1",
+    "user2_id": "2"
+  }
+}
+```
+
+
+Not currently in use
+> ## Episodes
+
+> ### Create episodes
+> ```
+> mutation createEpisode($input: EpisodeCreationInput!){
+>   createEpisode(input: $input){
+>     id
+>     episode_name
+>     podcast_id
+>   }
+> }
+> ```
+
+> ```
+> {
+>   “input”: {
+>     “episode_name”: “first episode!!!!“,
+>     “podcast_id”: 1
+>   }
+> }
+> ```
+
+> ## Podcasts
+> ### Create Podcast
+> ```
+> mutation createPodcast($input: PodcastCreationInput!){
+>   createPodcast(input: $input){
+>     id
+>     podcast_name
+>     rss_feed
+>   }
+> }
+> ```
+
+
+> ```
+> {
+>   "input": {
+>     "podcast_name": "test_name",
+>     "rss_feed": "test_rss"
+>   }
+> }
+> ```
