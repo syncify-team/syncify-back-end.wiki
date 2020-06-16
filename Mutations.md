@@ -54,8 +54,59 @@ mutation createFriendship($input: FriendshipCreationInput!){
 }
 ```
 
+## EpisodeStatus
+### createEpisodeStatus
 
-Not currently in use
+#### Starting a new episode
+Not required values are auto-assigned during creation:
+* `is_playing` => true
+* `completed' => false
+* `timestamp_in_episode` => 0
+* 'utc_start_time` => Date.now()
+```
+mutation createEpisodeStatus($input: EpisodeStatusCreationInput!){
+  createEpisodeStatus(input: $input){
+    id
+    user_id
+    duration
+    publish_date
+    episode_title
+    episode_description
+    episode_image_url
+    episode_file_url
+    podcast_title
+    podcast_author
+  }
+}
+```
+```
+{
+  "input": {
+    "user_id": "1",
+    "duration": "31265436",
+    "publish_date": "2018-06-21T14:34:48.000Z",
+    "episode_title": "Chapter Ten: One Year Later",
+    "episode_description": "What does the future hold for the ISIS returnee who confessed to murder? And what does he believe now?",
+    "episode_image_url": "https://content.production.cdn.art19.com/images/e6/93/c9/1b/e693c91b-a3e3-461a-bad2-58c934974872/b9c75492b00c01af5065c0f1451d489ccd1df17a0d1388d3a1ab24263920ce53721871f25d6fe29b57df2b494d54a97eb2a764ffe276e394cf01cdf291ee3443.jpeg",
+    "episode_file_url": "https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/2882a863-84a2-40a3-b70a-c5d45bd9c57c.mp3",
+    "podcast_title": "Caliphate",
+    "podcast_author": "The New York Times"
+  }
+}
+```
+
+#### Joining an episode mid-way
+When the user starts listening to an episode 'in sync' with someone else they do not begin at the start. You would expect to assign a different `utc_start_time` and `timestamp_in_episode`.
+We do not need to do this as the user will start at the `timestamp_in_episode` of the user they are following and will not use the database values. When they `pausePlayingEpisode()` it will update the database with the correct values for when they start again.
+
+#### Testing
+For creating a bunch of different episode statuses (some of which are mid-way), create some with the values of `utc_start_time` and `timestamp_in_episode`.
+Do not use quickly made up data for the podcast values as then you won't see an episode in the app.
+A set of episode status value mutations are provided in 'test data' section.
+
+
+
+## Not currently in use
 > ## Episodes
 
 > ### Create episodes
