@@ -104,6 +104,12 @@ For creating a bunch of different episode statuses (some of which are mid-way), 
 Do not use quickly made up data for the podcast values as then you won't see an episode in the app.
 A set of episode status value mutations are provided in 'test data' section.
 
+### deleteEpisodeStatus
+```
+mutation deleteEpisodeStatus{
+  deleteEpisodeStatus(id: "6")
+}
+```
 
 
 ## Not currently in use
