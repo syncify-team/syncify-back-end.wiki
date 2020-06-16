@@ -111,6 +111,17 @@ mutation deleteEpisodeStatus{
 }
 ```
 
+### pauseEpisodeStatus
+```
+mutation pauseEpisodeStatus($input: PauseEpisodeStatusInput!){
+  pauseEpisodeStatus(input: $input){
+    id
+    timestamp_in_episode
+  }
+}
+```
+
+
 
 ## Not currently in use
 > ## Episodes
