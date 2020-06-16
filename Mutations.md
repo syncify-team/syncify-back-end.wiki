@@ -32,16 +32,14 @@ mutation createUser($input: UserCreationInput!){
 
 ## Friendships
 ### Create Friendship
+* user1_id = User who is following
+* user2_id = User being followed
 ```
 mutation createFriendship($input: FriendshipCreationInput!){
   createFriendship(input: $input){
     id
-    user1 {
-      id
-    }
-    user2 {
-      id
-    }
+    user1_id
+    user2_id
   }
 }
 ```
