@@ -120,6 +120,18 @@ mutation pauseEpisodeStatus($input: PauseEpisodeStatusInput!){
   }
 }
 ```
+### continueEpisode
+```
+mutation continueEpisode($input: ControlEpisodeStatus!){
+  continueEpisode(input: $input){
+    id
+    timestamp_in_episode
+    is_playing
+    utc_time_start
+  }
+}
+```
+
 
 
 
