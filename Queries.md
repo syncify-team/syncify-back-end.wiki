@@ -2,10 +2,15 @@
 ### findUsersByInput
 ```
 {
-  findUsersByInput(id: "1", searchTerm: "j"){
+  findUsersByInput(userId: "1", searchTerm: "Sam"){
     id
+    username
+    email
     first_name
-    user1_id
+    last_name
+    social_login_type
+    auth0_id
+    image_url
   }
 }
 ```
