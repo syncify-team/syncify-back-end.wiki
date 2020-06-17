@@ -31,3 +31,33 @@
   }
 }
 ```
+Returns
+```
+{
+    "data": {
+        "friendList": [
+            {
+                "friendship_id": "1",
+                "friend": {
+                    "id": "2",
+                    "username": "zxcv",
+                    "first_name": "zxcv",
+                    "last_name": "xcv",
+                    "image_url": "https://www.thestatesman.com/wp-content/uploads/2017/08/1493458748-beauty-face-517.jpg"
+                }
+            },
+            {
+                "friendship_id": "2",
+                "friend": {
+                    "id": "3",
+                    "username": "qwert",
+                    "first_name": "qwer",
+                    "last_name": "qwer",
+                    "image_url": "https://www.thestatesman.com/wp-content/uploads/2017/08/1493458748-beauty-face-517.jpg"
+                }
+            }
+        ]
+    }
+}
+
+```
