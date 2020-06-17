@@ -53,7 +53,7 @@ _Bonus - return activity_status to show if user is active_
 * Set completed = 0
 
 2. **pauseEpisode**
-S* et playing = false
+* Set playing = false
 * Set positionWhilstPaused = milliseconds in track
 
 3. **continueEpisode**
