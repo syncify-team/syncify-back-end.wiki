@@ -1,4 +1,4 @@
-
+# Users
 ### findUsersByInput
 ```
 {
@@ -11,6 +11,23 @@
     social_login_type
     auth0_id
     image_url
+  }
+}
+```
+
+# Friendships
+### friendList
+```
+{
+  friendList(id: "1"){
+    friendship_id
+    friend{
+      id
+      username
+      first_name
+      last_name
+      image_url
+    }
   }
 }
 ```
