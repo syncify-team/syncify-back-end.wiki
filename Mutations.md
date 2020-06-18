@@ -111,19 +111,19 @@ mutation deleteEpisodeStatus{
 }
 ```
 
-### pauseEpisodeStatus
+### pausePlayingEpisode
 ```
-mutation pauseEpisodeStatus($input: PauseEpisodeStatusInput!){
-  pauseEpisodeStatus(input: $input){
+mutation pausePlayingEpisode($input: ControlEpisodeStatus!){
+  pausePlayingEpisode(input: $input){
     id
     timestamp_in_episode
   }
 }
 ```
-### continueEpisode
+### continuePausedEpisode
 ```
-mutation continueEpisode($input: ControlEpisodeStatus!){
-  continueEpisode(input: $input){
+mutation continuePausedEpisode($input: ControlEpisodeStatus!){
+  continuePausedEpisode(input: $input){
     id
     timestamp_in_episode
     is_playing
@@ -132,6 +132,16 @@ mutation continueEpisode($input: ControlEpisodeStatus!){
 }
 ```
 
+### completePlayingEpisode
+```
+mutation completePlayingEpisode($input: ControlEpisodeStatus!){
+  completePlayingEpisode(input: $input){
+    id
+    is_playing
+    completed
+  }
+}
+```
 
 
 
