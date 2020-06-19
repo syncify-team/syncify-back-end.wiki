@@ -61,3 +61,49 @@ Returns
 }
 
 ```
+
+# EpisodeStatus
+### userListenHistory
+Get all episode statuses from a users history
+```
+query{
+  userListenHistory(userId: "1"){
+    id
+    user_id
+    completed
+    is_playing
+    duration
+    utc_time_start
+    publish_date
+    episode_title
+    episode_description
+    episode_image_url
+    episode_file_url
+    podcast_title
+    podcast_author
+  }
+}
+```
+
+### usersListeningToThisEpisode
+Get a list of users who have listened to an episode
+```
+query usersListeningToThisEpisode($input: EpisodeGenerics!){
+  usersListeningToThisEpisode(input: $input){
+    id
+    username
+    email
+    first_name
+    last_name
+    image_url
+  }
+}
+```
+```
+{
+  "input": {
+	  "episode_title":"The Time Machine",
+	  "podcast_title":"Hidden Brain"
+  }
+}
+```
