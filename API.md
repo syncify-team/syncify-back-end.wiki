@@ -14,17 +14,20 @@
 * Return list of users (first_name, last_name, username, photo)
 _Bonus - return activity_status to show if user is active_
 
+2. **findUserById**
+* Search for user by an id
+* Return single user
+
+3. **userByAuthId**
+* Search by auth0id
+* Return single user
+
 > ### Excess
-> 2. **allUsers**
+> 4. **allUsers**
 > * Return all users (useful for dev but not in API)
 
-> 3. **userByAuthId**
-> * Search by auth0id
-> * Return single user
 
-> 4. **findUserById**
-> * Search for user by an id
-> * Return single user
+
 
 ## Friendships
 ### Mutations
