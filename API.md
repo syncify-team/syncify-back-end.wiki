@@ -52,15 +52,15 @@ _Bonus - return activity_status to show if user is active_
 * Set startUTC = now
 * Set completed = 0
 
-2. **pauseEpisode**
+2. **pausePlayingEpisode**
 * Set playing = false
 * Set positionWhilstPaused = milliseconds in track
 
-3. **continueEpisode**
+3. **continuePausedEpisode**
 * Set playing = true
 * Set startUTC = now - positionWhilstPaused
 
-4. **completeEpisode**
+4. **completePlayingEpisode**
 * Set playing = false
 * Set completed += 1
 
