@@ -29,6 +29,14 @@ mutation createUser($input: UserCreationInput!){
   }
 }
 ```
+### Delete a user
+```
+mutation deleteUser{
+  deleteUser(id: "1")
+}
+```
+
+
 
 ## Friendships
 ### Create Friendship
@@ -43,7 +51,6 @@ mutation createFriendship($input: FriendshipCreationInput!){
   }
 }
 ```
-
 
 ```
 {
