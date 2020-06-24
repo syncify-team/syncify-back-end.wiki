@@ -7,6 +7,10 @@
 * Change name, image url, username, email address
 
 3. **deleteUser**
+* Removes user from database
+
+4. **signIn**
+Takes a token as input and signs the user in or creates a new user. Returns the users details.
 
 ### Queries
 1. **findUsersByInput**
@@ -30,6 +34,7 @@ _Bonus - return activity_status to show if user is active_
 
 
 ## Friendships
+_(followers but not renamed yet)_
 ### Mutations
 1.  **createFriendship**
  * Do not create duplicate friendship (check user_ids)
@@ -44,7 +49,7 @@ Return list of friends (first_name, last_name, username, photo)
 _Bonus - return activity_status to show if user is active_
 
 > ### Excess:
-> 2. **allFriendships**
+> 2. **friendships**
 > * Return all friendships (useful for dev but not in API)
 
  ## EpisodeStatus
@@ -71,9 +76,14 @@ _Bonus - return activity_status to show if user is active_
 1. **userListenHistory**
 * Input user_id
 * Return all episodesStatuses user listened to in date order + user profile
+
 2. **episodeStatusById**
 * Input episodeStatus id
 * Return episode, position, friends listening
+
+> ###### Excess
+> **episodeStatuseees
+> * Returns all episode statuses created
 
 > ### Nice to have
 
