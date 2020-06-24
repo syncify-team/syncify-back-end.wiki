@@ -15,6 +15,22 @@
 }
 ```
 
+### user
+```
+{
+  user(id: "1"){
+    id
+    username
+    email
+    first_name
+    last_name
+    social_login_type
+    auth0_id
+    image_url
+  }
+}
+```
+
 # Friendships
 ### friendList
 ```
@@ -63,6 +79,27 @@ Returns
 ```
 
 # EpisodeStatus
+### episodeStatusById
+Retrieve details of a single episode status
+```
+query{
+  episodeStatusById(id: "1"){
+    id
+    user_id
+    completed
+    is_playing
+    duration
+    utc_time_start
+    publish_date
+    episode_title
+    episode_description
+    episode_image_url
+    episode_file_url
+    podcast_title
+    podcast_author
+  }
+}
+
 ### userListenHistory
 Get all episode statuses from a users history
 ```
@@ -107,3 +144,24 @@ query usersListeningToThisEpisode($input: EpisodeGenerics!){
   }
 }
 ```
+
+### episodeStatuseees
+Retrieve details of all episode statuses
+```
+query{
+  episodeStatuseees{
+    id
+    user_id
+    completed
+    is_playing
+    duration
+    utc_time_start
+    publish_date
+    episode_title
+    episode_description
+    episode_image_url
+    episode_file_url
+    podcast_title
+    podcast_author
+  }
+}
