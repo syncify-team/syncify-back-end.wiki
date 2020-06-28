@@ -100,6 +100,7 @@ query{
   }
 }
 
+
 ### userListenHistory
 Get all episode statuses from a users history
 ```
@@ -121,6 +122,7 @@ query{
   }
 }
 ```
+
 
 ### usersListeningToThisEpisode
 Get a list of users who have listened to an episode
