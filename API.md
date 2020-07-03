@@ -85,6 +85,14 @@ _Bonus - return activity_status to show if user is active_
 * Input episode id
 * Return users listening to the episode currently, identify friends and non-friends
 
+4. **activeFriendsEpisodes**
+* Input user_id
+* Return list of friends that have an episode playing
+
+5. **activeUsersEpisodes**
+* Input user_id
+* Return list of all users that have an episode playing
+
 
 > ###### Excess
 > **episodeStatuseees
@@ -92,10 +100,6 @@ _Bonus - return activity_status to show if user is active_
 
 
 > ### Nice to have
-
-> 4. **friendsCurrentlyListening**
-> * Input user_id
-> * Return list of friends that have an episode playing
 
 > 5. **friendsActiveEpisodes**
 > * Input user_id
