@@ -149,6 +149,53 @@ query usersListeningToThisEpisode($input: EpisodeGenerics!){
 }
 ```
 
+### activeFriendsEpisodes
+* Return list of friends that have an episode playing
+```
+ query activeFriendsEpisodes($input: ID!){
+  activeFriendsEpisodes(userId: $input){
+    id
+    is_playing
+    duration
+    utc_time_start
+    publish_date
+    episode_title
+    episode_description
+    episode_image_url
+    episode_file_url
+    podcast_title
+    podcast_author
+    user_id
+    username
+    user_img_url
+  }
+}
+```
+
+### activeUsersEpisodes
+* Return list of all users that have an episode playing
+```
+ query activeUsersEpisodes($input: ID!){
+  activeUsersEpisodes(userId: $input){
+    id
+    is_playing
+    duration
+    utc_time_start
+    publish_date
+    episode_title
+    episode_description
+    episode_image_url
+    episode_file_url
+    podcast_title
+    podcast_author
+    user_id
+    username
+    user_img_url
+  }
+}
+```
+
+
 ### episodeStatuseees
 Retrieve details of all episode statuses
 ```
