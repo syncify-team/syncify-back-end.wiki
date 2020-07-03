@@ -152,8 +152,8 @@ query usersListeningToThisEpisode($input: EpisodeGenerics!){
 ### activeFriendsEpisodes
 * Return list of friends that have an episode playing
 ```
- query activeFriendsEpisodes($input: ID!){
-  activeFriendsEpisodes(userId: $input){
+ query activeFriendsEpisodes($userId: ID!){
+  activeFriendsEpisodes(userId: $userId){
     id
     is_playing
     duration
@@ -175,8 +175,8 @@ query usersListeningToThisEpisode($input: EpisodeGenerics!){
 ### activeUsersEpisodes
 * Return list of all users that have an episode playing
 ```
- query activeUsersEpisodes($input: ID!){
-  activeUsersEpisodes(userId: $input){
+ query activeUsersEpisodes($userId: ID!){
+  activeUsersEpisodes(userId: $userId){
     id
     is_playing
     duration
