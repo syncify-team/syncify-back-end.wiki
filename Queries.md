@@ -195,6 +195,31 @@ query usersListeningToThisEpisode($input: EpisodeGenerics!){
 }
 ```
 
+### recentFriendsEpisodes
+* Return list of all users that have an episode playing
+```
+ query recentFriendsEpisodes($userId: ID!){
+  recentFriendsEpisodes(userId: $userId){
+    id
+    is_playing
+    duration
+    utc_time_start
+    publish_date
+    episode_title
+    episode_description
+    episode_image_url
+    episode_file_url
+    podcast_title
+    podcast_author
+    user_id
+    username
+    user_img_url
+  }
+}
+```
+
+
+
 
 ### episodeStatuseees
 Retrieve details of all episode statuses
